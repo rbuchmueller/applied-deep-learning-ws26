@@ -1,12 +1,11 @@
 """
 Supervised contrastive learning with  2 paintings per artist per batch
 
-Run these for the two experiments:
-python -u src/train_supcon.py --run-name m1_ce_control --supcon-weight 0
-python -u src/train_supcon.py --run-name m1_supcon --supcon-weight 0.05
+You can steer the parametrization as as added int the arguments for example:
+--supcon-weight 0    or   --supcon-weight 0.05 to steer contrastive learning
 
 also use a smoke test to check if script is working
-python -u src/train_supcon.py --smoke-test
+ --smoke-test
 """
 
 import argparse
