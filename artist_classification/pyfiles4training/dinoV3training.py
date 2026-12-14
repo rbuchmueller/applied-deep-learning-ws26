@@ -16,6 +16,7 @@ from torch import nn
 from torch.utils.data import Dataset, DataLoader
 from datasets import load_dataset
 from tqdm.auto import tqdm
+from pathlib import Path
 
 
 print("Starting the fine tuning file")
@@ -38,7 +39,9 @@ precision = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
 scaler = torch.amp.GradScaler("cuda", enabled=(precision == torch.float16))
 print("Using mixed precision:", precision)
 
-project = Path.home() / "raphael" / "artist-classification"
+
+
+project = Path(__file__).resolve().parent.parent
 cache = project / "data" / "raw" / "hf_cache"
 cache.mkdir(parents=True, exist_ok=True)
 
