@@ -504,7 +504,7 @@ def main():
     else:
         print("Training with genre + palette negatives")
 
-    project = Path.home() / "raphael" / "artist-classification"
+    project = Path(__file__).resolve().parent.parent
     model_name = "vit_base_patch16_dinov3.lvd1689m"
     saved = torch.load(project / "checkpoints" / "dinov3_finetuned_best.pt",
                        map_location="cpu", weights_only=True)
