@@ -29,14 +29,23 @@ Secondary targets in the context of execise "Beating the stars" is the accuracy 
 
 ## Breakdown tasks and hours spend
 Reviewing related work and choosing a model to pick: 7
+
 Dataset retrvieval, analysis and initl processing: 6
+
 Environemnt and GPU configuration: 10
+
 Implementation of baseline (B1): 6
+
 Fine-tuning (B2): 4
+
 Contrastive learning (M1): 4
+
 Color palette sampling (M2): 3
+
 Additional trials and tests such as sampling for various meta data combinations: 16
+
 Analysis of result (also to create meaningfull figures and examples for final presentation): 10
+
 Documentation: 2
 
 ## Running Instructions
