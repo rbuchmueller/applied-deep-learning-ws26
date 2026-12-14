@@ -21,7 +21,7 @@ Secondary targets in the context of execise "Beating the stars" is the accuracy 
 
 ## Achieved value of that metric
 | Model | Top-1 Accuracy | Top-5 Accuracy | Macro-F1 |
-|||||
+|---|---|---|---|
 | B1 | 72.55% | 90.95% | 68.85% |
 | B2 | 82.42% | 94.62% | 78.21% |
 | M1 | 82.93% | 94.67% | 78.69% |
