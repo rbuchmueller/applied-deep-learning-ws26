@@ -48,6 +48,8 @@ python -m pip install -r requirements.txt
 The code is split between training (see pyfiles4training folder) and analysis (see analysis folder).  
 Smoke tests and simple notebooks are are available throughout the execution and analysis files. 
 
+# The trained model checkpoints are available under GitHub Releases. Download and extract trained_models.zip into a new folder artist_classification/checkpoints/ directory to reproduce the evaluation without retraining.
+
 ### Data retrieval
 First, run analysis/01_data_preprocessing.ipynb in JupyterLab to download WikiArt and generate the dataset splits.
 Second, run all files for model development as listed below. Parametrization was implemented for testing several options. The listed ones below are a result of the final configuration which, to the best of my knowledge, stated the best results so far:
