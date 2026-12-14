@@ -3,14 +3,10 @@ One more experiemnt for the artist classifiction:  the artist batches are specif
 So I first looked at the miscalssified pictures and similarities in the color profiles. so focusing the contrastive learning and learning color dfifferences as pairwise batches seems reasonable.
 However, there might be much more to it. For exmaple, the brush strokes or the placement of the objects would be so instresting to consider...I honestly needed to limit the time working on this as this onl ya 3 ECTS course...
 
-Run normal:
-python -u src/train_genre_palette_supcon.py --run-name m3_genre_palette --supcon-weight 0.05
+Paraemters same as before: --supcon-weight 0.05
+Run only with color (no genre): --run-name m3_palette_only --disable-genre-conditioning --supcon-weight 0.05
 
-Run only with color (no genre):
-python -u src/train_genre_palette_supcon.py --run-name m3_palette_only --disable-genre-conditioning --supcon-weight 0.05
-
-To check the sampling before training:
-python -u src/train_genre_palette_supcon.py --audit-only
+To check the sampling before training for inital eval: --audit-only
 """
 from tqdm.auto import tqdm
 from PIL import Image
