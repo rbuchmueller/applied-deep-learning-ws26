@@ -334,7 +334,8 @@ class MyPaintings(Dataset):
 
 
 def load_data():
-    project = Path.home() / "raphael" / "artist-classification"
+    project = Path.cwd()
+    project = project.parent
     folder = project / "data" / "raw" / "hf_cache"
     folder.mkdir(parents=True, exist_ok=True)
     print("Loading wikiart")
