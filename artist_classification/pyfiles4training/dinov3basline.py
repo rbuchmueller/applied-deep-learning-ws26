@@ -18,7 +18,7 @@ from torch import nn
 from torch.utils.data import Dataset, DataLoader, TensorDataset
 from datasets import load_dataset
 from tqdm.auto import tqdm
-
+from pathlib import Path
 
 
 print("start with linear model")
@@ -31,7 +31,7 @@ if torch.cuda.is_available():
 else:
     raise RuntimeError("No GPU found, this needs the gpu server")
 # needs to be dynamic at some point i guess...
-project = Path.home() / "raphael" / "artist-classification"
+project = Path(__file__).resolve().parent.parent
 
 # import from paintings into cache (see jupyter files to retrieve)
 cache = project / "data" / "raw" / "hf_cache"
