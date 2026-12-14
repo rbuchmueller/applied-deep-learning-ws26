@@ -27,7 +27,7 @@ import torch.nn.functional as F
 from torch import nn
 from torch.utils.data import Dataset, DataLoader, BatchSampler
 from datasets import load_dataset
-
+from pathlib import Path
 
 
 # same batch setup as before, 2 paintings for every artist
@@ -87,7 +87,7 @@ def palette_descriptor(picture):
 
 
 def load_or_create_train_palettes(known_data, train_indices):
-    project = Path.home() / "raphael" / "artist-classification"
+    project = Path(__file__).resolve().parent.parent
     palette_file = project / "data" / "processed" / "palette_hsv_12_4_4_64_v1_train.pt"
     train_indices = torch.as_tensor(train_indices, dtype=torch.long).cpu()
 
