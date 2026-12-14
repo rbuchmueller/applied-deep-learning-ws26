@@ -24,7 +24,6 @@ def get_function(file_name, function_name):
 
 
 def test_files():
-    # Check if the four scripts and five notebooks are valid files
     scripts = sorted((project / "pyfiles4training").glob("*.py"))
     notebooks = sorted((project / "analysis").glob("*.ipynb"))
     assert len(scripts) >= 4
@@ -36,7 +35,7 @@ def test_files():
 
 
 def test_color_palettes():
-    make_palette = get_function("04_dinov3contrastive_with_color.py", "palette_descriptor")
+    make_palette = get_function("04_dinvov3constrastive_with_color.py", "palette_descriptor")
     red = make_palette(Image.new("RGB", (64, 64), "red"))
     blue = make_palette(Image.new("RGB", (64, 64), "blue"))
     assert np.isclose(np.linalg.norm(red), 1.0)
