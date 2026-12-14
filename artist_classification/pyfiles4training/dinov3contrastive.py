@@ -23,6 +23,8 @@ from torch import nn
 from torch.utils.data import Dataset, DataLoader, BatchSampler
 from datasets import load_dataset
 from tqdm.auto import tqdm
+from pathlib import Path
+
 
 
 # parse the inputs aso providing standard inputs, see commands above
@@ -86,7 +88,7 @@ precision = torch.bfloat16 if major >= 8 and torch.cuda.is_bf16_supported() else
 scaler = torch.amp.GradScaler("cuda", enabled=(precision == torch.float16))
 print("Mixed precision is", precision)
 
-project = Path.home() / "raphael" / "artist-classification"
+project = Path(__file__).resolve().parent.parent
 cache = project / "data" / "raw" / "hf_cache"
 cache.mkdir(parents=True, exist_ok=True)
 
