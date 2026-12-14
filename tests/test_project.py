@@ -9,9 +9,11 @@ import torch
 import torch.nn.functional as F
 from PIL import Image
 
-project = Path(__file__).resolve().parent.parent
+repo = Path(__file__).resolve().parents[1]
+project = repo / "artist_classification"
 
-
+if not (project / "pyfiles4training").is_dir():
+    project = repo
 def get_function(file_name, function_name):
     path = project / "pyfiles4training" / file_name
     code = ast.parse(path.read_text(encoding="utf-8"))
