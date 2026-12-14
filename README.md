@@ -13,15 +13,8 @@ In general, I developed multiple instances and tried to improve accuracy through
 
 In the following, I will establish the overall deliverables requested, including the specifications as error metric and target, actually achieved value and the amount of time spent. Judging from last evaluation, there seem to be more criteria than actually mentioned. I, thus, include a short reasoning report to explain my decision process of the actual development.
 
-### Error Metric
-
-I decided to use Top-1 classification accuracy as main error metric to compare to the state-of-the-art. Additionally, I report macro-F1 and top-5 accuracy following the related work as referenced below for comparability.
-
-### Target of that error metric that I want to achieve
-
-I developed a first baseline of the pure DINOv3 model with initial linear probing as baseline which results in **72.55% Top-1 accuracy**.
-
-Secondary targets in the context of exercise "Beating the stars" are the accuracy scores of **ArtSleuth's 79.00%** and **Zhao's 93.50%** – they come with different approaches and training standards. For example, Zhao et al. decided to train and evaluate on the top 23 represented artists which naturally gives the authors an advantage.
+I decided to use **Top-1 classification accuracy** as main error metric to compare to the state-of-the-art. Additionally, I report **macro-F1** and **top-5 accuracy** following the related work as referenced below for comparability.
+My target of what should be achieved at minimum is beating the pure DINOv3 model with initial linear probing as baseline which results in **72.55% Top-1 accuracy**.  A secondary, more challenging target in the context of exercise "Beating the stars" are the accuracy scores of **ArtSleuth's 79.00%** and **Zhao's 93.50%** – they come with different approaches and training standards. For example, Zhao et al. decided to train and evaluate on the top 23 represented artists which naturally gives the authors an advantage.
 
 ### Achieved value of that metric
 
