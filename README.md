@@ -59,18 +59,18 @@ Smoke tests and simple notebooks are available throughout the execution and anal
 
 ### Data retrieval
 
-**First**, run `analysis/01_data_preprocessing.ipynb` in JupyterLab to download WikiArt and generate the dataset splits.
+**First**, run `analysis/0_retrieval_and_preprocessing.ipynb` in JupyterLab to download WikiArt and generate the dataset splits.
 
 **Second**, run all files for model development as listed below. Parametrization was implemented for testing several options. The listed ones below are a result of the final configuration which, to the best of my knowledge, stated the best results so far:
 
 ```bash
 python -u pyfiles4training/01_dinov3basline.py
 
-python -u pyfiles4training/02_dinov3training.py
+python -u pyfiles4training/02_dinoV3training.py
 
 python -u pyfiles4training/03_dinov3contrastive.py --run-name m1_supcon --supcon-weight 0.05
 
-python -u pyfiles4training/04_dinov3contrastive_with_color.py --run-name m3_palette_only --disable-genre-conditioning --supcon-weight 0.05
+python -u pyfiles4training/04_dinvov3constrastive_with_color.py --run-name m3_palette_only --disable-genre-conditioning --supcon-weight 0.05
 ```
 
 **Third**, run the analysis files located in the `analysis` folder in the given order of files.
